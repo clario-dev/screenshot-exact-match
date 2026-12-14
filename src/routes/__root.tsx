@@ -13,7 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import { Toaster } from "sonner";
 
 import appCss from "../styles.css?url";
-import { SiteFooter } from "@/components/site-footer";
+import { CinematicFooter } from "@/components/ui/motion-footer";
 import { SiteHeader } from "@/components/site-header";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
@@ -96,9 +96,13 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <SiteHeader />
-      <main><Outlet /></main>
-      <SiteFooter />
+      <div className="relative pb-[var(--cinematic-footer-height,0px)]">
+        <SiteHeader />
+        <main className="relative z-10 rounded-b-[2rem] bg-background shadow-footer-reveal">
+          <Outlet />
+        </main>
+      </div>
+      <CinematicFooter />
       <a
         href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite avoir plus d’informations.")}
         target="_blank"

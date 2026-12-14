@@ -34,6 +34,7 @@
   --font-display: "Cormorant Garamond", serif;
   --shadow-elegant: 0 24px 70px -30px var(--shadow-color);
   --shadow-lift: 0 18px 45px -22px var(--shadow-color);
+  --shadow-footer-reveal: 0 34px 70px -26px var(--shadow-color);
   --animate-reveal: reveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-fade: fade 1s ease-out both;
   --animate-drift: drift 12s ease-in-out infinite alternate;
@@ -61,6 +62,7 @@
   --input: oklch(0.855 0.02 82);
   --ring: oklch(0.72 0.132 83);
   --shadow-color: oklch(0.09 0.003 85 / 32%);
+  --cinematic-footer-height: 0px;
 }
 
 .dark {
