@@ -10,33 +10,103 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ArrivagesRouteImport } from './routes/arrivages'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as PressingRouteImport } from './routes/pressing'
+import { Route as TapisRouteImport } from './routes/tapis'
+import { Route as CollectionsGenderCategoryRouteImport } from './routes/collections.$gender.$category'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArrivagesRoute = ArrivagesRouteImport.update({
+  id: '/arrivages',
+  path: '/arrivages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PressingRoute = PressingRouteImport.update({
+  id: '/pressing',
+  path: '/pressing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TapisRoute = TapisRouteImport.update({
+  id: '/tapis',
+  path: '/tapis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CollectionsGenderCategoryRoute =
+  CollectionsGenderCategoryRouteImport.update({
+    id: '/collections/$gender/$category',
+    path: '/collections/$gender/$category',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/arrivages': typeof ArrivagesRoute
+  '/contact': typeof ContactRoute
+  '/pressing': typeof PressingRoute
+  '/tapis': typeof TapisRoute
+  '/collections/$gender/$category': typeof CollectionsGenderCategoryRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/arrivages': typeof ArrivagesRoute
+  '/contact': typeof ContactRoute
+  '/pressing': typeof PressingRoute
+  '/tapis': typeof TapisRoute
+  '/collections/$gender/$category': typeof CollectionsGenderCategoryRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/arrivages': typeof ArrivagesRoute
+  '/contact': typeof ContactRoute
+  '/pressing': typeof PressingRoute
+  '/tapis': typeof TapisRoute
+  '/collections/$gender/$category': typeof CollectionsGenderCategoryRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/arrivages'
+    | '/contact'
+    | '/pressing'
+    | '/tapis'
+    | '/collections/$gender/$category'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/arrivages'
+    | '/contact'
+    | '/pressing'
+    | '/tapis'
+    | '/collections/$gender/$category'
+  id:
+    | '__root__'
+    | '/'
+    | '/arrivages'
+    | '/contact'
+    | '/pressing'
+    | '/tapis'
+    | '/collections/$gender/$category'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ArrivagesRoute: typeof ArrivagesRoute
+  ContactRoute: typeof ContactRoute
+  PressingRoute: typeof PressingRoute
+  TapisRoute: typeof TapisRoute
+  CollectionsGenderCategoryRoute: typeof CollectionsGenderCategoryRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +118,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/arrivages': {
+      id: '/arrivages'
+      path: '/arrivages'
+      fullPath: '/arrivages'
+      preLoaderRoute: typeof ArrivagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pressing': {
+      id: '/pressing'
+      path: '/pressing'
+      fullPath: '/pressing'
+      preLoaderRoute: typeof PressingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tapis': {
+      id: '/tapis'
+      path: '/tapis'
+      fullPath: '/tapis'
+      preLoaderRoute: typeof TapisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/collections/$gender/$category': {
+      id: '/collections/$gender/$category'
+      path: '/collections/$gender/$category'
+      fullPath: '/collections/$gender/$category'
+      preLoaderRoute: typeof CollectionsGenderCategoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ArrivagesRoute: ArrivagesRoute,
+  ContactRoute: ContactRoute,
+  PressingRoute: PressingRoute,
+  TapisRoute: TapisRoute,
+  CollectionsGenderCategoryRoute: CollectionsGenderCategoryRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

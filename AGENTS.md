@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Catalog content and business contact details live in `src/data/catalog.ts`; WhatsApp message builders live in `src/lib/whatsapp.ts` so every order uses the same destination and format.
