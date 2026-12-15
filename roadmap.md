@@ -10,3 +10,4 @@
 - [x] Refondre le pied de page selon le modèle fourni, avec grand mot-symbole interactif
 - [x] Vérifier les trois sections sur ordinateur et mobile, puis enregistrer la version
 - [x] Remplacer l’icône WhatsApp par la pastille fournie et mettre le logo de l’entête sans fond
+- [ ] Ajouter et vérifier les copies des photos et logos consultables dans le dépôt Git

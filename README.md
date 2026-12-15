@@ -1,6 +1,10 @@
-# Screenshot Exact Match
+# Touré Kawoura
 
-Implement exactly the screenshot and nothing else
+## Fichiers image dans le dépôt
+
+Les photos et logos originaux sont disponibles dans [`docs/images`](docs/images), aux formats PNG, JPG et WebP. Ouvrez un fichier dans le dépôt Git pour voir son aperçu ou le télécharger.
+
+Le site conserve ses références Lovable dans `src/assets/*.asset.json` : ces fichiers JSON décrivent les médias hébergés et ne sont pas eux-mêmes des images. Les copies dans `docs/images` servent uniquement à consulter les images dans Git, sans modifier le site. Le favicon utilisé par le site reste dans [`public/favicon.png`](public/favicon.png).
 
 This project was built with [Lovable](https://lovable.dev).
 

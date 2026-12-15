@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Catalog content and business contact details live in `src/data/catalog.ts`; WhatsApp message builders live in `src/lib/whatsapp.ts` so every order uses the same destination and format.
+- Keep Git-viewable image copies in `docs/images` separate from the app's CDN asset pointers; this lets the repository display the originals without changing site delivery.
