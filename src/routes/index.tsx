@@ -2,8 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Droplets, MapPin, MessageCircle, Shirt, Sparkles } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
+import { RuntimeHero } from "@/components/runtime-hero";
+import { VideoTemplateGallery } from "@/components/video-template-gallery";
 import { buttonVariants } from "@/components/ui/button";
-import { abayaPhoto, blueJilbabPhoto, collections, pressingPhoto, products, WHATSAPP_DISPLAY } from "@/data/catalog";
+import { collections, pressingPhoto, products, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 
@@ -22,42 +24,8 @@ function Index() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-secondary text-secondary-foreground">
-        <div className="container-luxe grid min-h-[720px] lg:grid-cols-[1.02fr_0.98fr] lg:gap-10">
-          <div className="relative z-10 flex flex-col justify-center py-20 lg:py-24">
-            <div className="absolute -left-24 top-16 size-64 animate-drift rounded-full border border-primary/15" />
-            <p className="eyebrow animate-reveal text-primary">Touré Kawoura · Parakou</p>
-            <h1 className="mt-6 animate-reveal font-display text-[4.3rem] leading-[0.84] font-medium tracking-[-0.045em] [animation-delay:100ms] sm:text-8xl lg:text-[7.4rem]">
-              L’élégance<br />
-              <span className="italic text-primary">en héritage.</span>
-            </h1>
-            <p className="mt-8 max-w-md animate-reveal text-sm leading-7 text-secondary-foreground/65 [animation-delay:200ms]">
-              Des pièces choisies pour leur allure, un accueil attentif et le soin de vos vêtements. Votre style commence ici.
-            </p>
-            <div className="mt-9 flex animate-reveal flex-wrap gap-3 [animation-delay:300ms]">
-              <Link to="/collections/$gender/$category" params={{ gender: "hommes", category: "jilbab" }} className={buttonVariants({ size: "lg" })}>
-                Découvrir la boutique <ArrowRight />
-              </Link>
-              <Link to="/arrivages" className={buttonVariants({ variant: "lightOutline", size: "lg" })}>Nos arrivages</Link>
-            </div>
-            <div className="mt-14 flex flex-wrap gap-x-8 gap-y-3 border-t border-secondary-foreground/15 pt-6 text-[10px] font-semibold tracking-[0.18em] text-secondary-foreground/55 uppercase">
-              <span>Vêtements</span><span>Tapis</span><span>Pressing</span>
-            </div>
-          </div>
-
-          <div className="relative min-h-[520px] lg:min-h-full">
-            <div className="absolute inset-0 left-8 overflow-hidden lg:left-0">
-              <img src={blueJilbabPhoto} alt="Jilbab homme bleu nuit Touré Kawoura" className="size-full animate-fade object-cover object-top" />
-              <div className="absolute inset-0 bg-secondary/10" />
-            </div>
-            <div className="absolute -bottom-1 left-0 hidden w-[42%] animate-reveal border-[8px] border-secondary bg-secondary shadow-elegant md:block [animation-delay:400ms]">
-              <img src={abayaPhoto} alt="Abaya noire Touré Kawoura" className="aspect-[3/4] w-full object-cover" />
-              <p className="bg-secondary py-3 text-center text-[9px] font-semibold tracking-[0.18em] text-primary uppercase">Collection femme</p>
-            </div>
-            <p className="absolute right-4 top-8 hidden text-[9px] font-semibold tracking-[0.25em] text-secondary uppercase [writing-mode:vertical-rl] lg:block">La sélection Touré Kawoura</p>
-          </div>
-        </div>
-      </section>
+      <RuntimeHero />
+      <VideoTemplateGallery />
 
       <section className="container-luxe py-20 md:py-28">
         <div className="grid gap-8 md:grid-cols-[0.75fr_1.25fr] md:items-end">

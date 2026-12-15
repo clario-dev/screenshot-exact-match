@@ -5,3 +5,7 @@
 - [x] Construire l’accueil, les collections, les arrivages et le portant interactif homme
 - [x] Construire l’espace Pressing avec demande WhatsApp et la page Contact avec l’adresse de Parakou
 - [x] Vérifier les liens WhatsApp, les pages et les parcours sur ordinateur et mobile
+- [x] Adapter le nouveau hero plein écran avec les visuels et l’identité Touré Kawoura
+- [x] Créer la galerie de vidéos filtrables avec des médias et contenus originaux
+- [x] Refondre le pied de page selon le modèle fourni, avec grand mot-symbole interactif
+- [x] Vérifier les trois sections sur ordinateur et mobile, puis enregistrer la version

@@ -1,0 +1,269 @@
+.runtime-hero-root {
+  isolation: isolate;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+}
+
+.runtime-hero {
+  position: relative;
+  height: calc(100svh - 106px);
+  min-height: 650px;
+  max-height: 980px;
+  overflow: hidden;
+}
+
+.runtime-hero__poster,
+.runtime-hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.runtime-hero__video {
+  opacity: 1;
+}
+
+.runtime-hero__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--secondary) 45%, transparent), transparent 42%, color-mix(in oklab, var(--secondary) 48%, transparent));
+}
+
+.runtime-hero__particles {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mask-image: linear-gradient(transparent, var(--secondary) 4%, var(--secondary) 96%, transparent);
+}
+
+.runtime-hero__content {
+  position: relative;
+  z-index: 3;
+  width: min(100% - 5rem, 88rem);
+  height: 100%;
+  margin-inline: auto;
+  padding-top: clamp(5rem, 11vh, 8.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  align-items: start;
+  gap: 3rem;
+}
+
+.runtime-hero h1 {
+  margin: 0;
+  max-width: 760px;
+  font-family: var(--font-display);
+  font-size: clamp(4.6rem, 6.8vw, 7rem);
+  font-weight: 500;
+  line-height: 0.84;
+  letter-spacing: -0.055em;
+  text-shadow: 0 2px 22px var(--shadow-color);
+}
+
+.runtime-hero h1 span {
+  display: inline-block;
+  margin-top: 0.12em;
+  font-style: italic;
+  color: var(--primary);
+  background-image: linear-gradient(90deg, var(--secondary-foreground), var(--primary) 45%, var(--accent) 65%, var(--secondary-foreground));
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: runtime-hero-shimmer 6s ease-in-out infinite;
+}
+
+.runtime-hero__description {
+  max-width: 400px;
+  justify-self: end;
+  padding-top: 0.8rem;
+  text-align: right;
+}
+
+.runtime-hero__description > p:first-child {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+  line-height: 1.65;
+  font-weight: 600;
+  text-shadow: 0 1px 12px var(--shadow-color);
+}
+
+.runtime-hero__details {
+  margin: 0 0 1.5rem;
+  color: color-mix(in oklab, var(--secondary-foreground) 82%, transparent);
+  font-size: 0.875rem;
+  line-height: 1.75;
+  text-shadow: 0 1px 10px var(--shadow-color);
+}
+
+.runtime-hero__ctas {
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.runtime-hero__ctas a {
+  min-height: 64px;
+  padding: 0.85rem 1.4rem;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  font-weight: 700;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.runtime-hero__ctas a:hover {
+  transform: translateY(-2px);
+}
+
+.runtime-hero__ctas a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+
+.runtime-hero__ctas svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex-shrink: 0;
+}
+
+.runtime-hero__primary {
+  color: var(--primary-foreground);
+  background: var(--primary);
+  box-shadow: 0 0 28px color-mix(in oklab, var(--primary) 25%, transparent);
+}
+
+.runtime-hero__primary:hover {
+  background: color-mix(in oklab, var(--primary) 88%, var(--secondary-foreground));
+}
+
+.runtime-hero__secondary {
+  color: var(--secondary-foreground);
+  border: 1px solid color-mix(in oklab, var(--secondary-foreground) 38%, transparent);
+  background: color-mix(in oklab, var(--secondary-foreground) 12%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.runtime-hero__secondary:hover {
+  border-color: var(--primary);
+  background: color-mix(in oklab, var(--secondary-foreground) 20%, transparent);
+}
+
+.runtime-hero__fade {
+  position: absolute;
+  z-index: 2;
+  inset-inline: 0;
+  bottom: 0;
+  height: 4rem;
+  background: linear-gradient(transparent, var(--secondary));
+  pointer-events: none;
+}
+
+@keyframes runtime-hero-shimmer {
+  from { background-position: 180% 0; }
+  to { background-position: -180% 0; }
+}
+
+@media (max-width: 1023px) {
+  .runtime-hero__content {
+    width: min(100% - 3rem, 88rem);
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+    gap: 2rem;
+  }
+
+  .runtime-hero h1 {
+    font-size: clamp(4rem, 7.5vw, 5.5rem);
+  }
+
+  .runtime-hero__ctas {
+    flex-direction: column;
+  }
+
+  .runtime-hero__ctas a {
+    min-height: 54px;
+  }
+}
+
+@media (max-width: 767px) {
+  .runtime-hero {
+    height: calc(100svh - 106px);
+    min-height: 650px;
+    max-height: 820px;
+  }
+
+  .runtime-hero__poster,
+  .runtime-hero__video {
+    object-position: 54% center;
+  }
+
+  .runtime-hero__content {
+    width: calc(100% - 3rem);
+    padding-top: 3.4rem;
+    display: block;
+  }
+
+  .runtime-hero h1 {
+    font-size: clamp(3.8rem, 17vw, 5rem);
+    line-height: 0.85;
+  }
+
+  .runtime-hero__description {
+    max-width: none;
+    padding: 0;
+  }
+
+  .runtime-hero__description > p {
+    display: none;
+  }
+
+  .runtime-hero__ctas {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 4.5rem;
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .runtime-hero__ctas a {
+    min-height: 56px;
+    padding: 0.75rem 1.05rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 430px) {
+  .runtime-hero__ctas {
+    flex-direction: column;
+    bottom: 7rem;
+  }
+
+  .runtime-hero__ctas a {
+    width: 100%;
+    min-height: 50px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .runtime-hero h1 span {
+    animation: none;
+  }
+
+  .runtime-hero__video {
+    display: none;
+  }
+
+  .runtime-hero__ctas a:hover {
+    transform: none;
+  }
+}
