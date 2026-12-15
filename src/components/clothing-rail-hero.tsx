@@ -1,8 +1,9 @@
-import { ArrowLeft, ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
 
 import { createProductWhatsAppUrl } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export type RailGarment = {
   id: string;
@@ -113,7 +114,7 @@ export default function ClothingRailHero({ items, eyebrow, heading, caption, aut
             <h2 className="mt-2 font-display text-3xl">{current.name}</h2>
             <p className="mt-2 text-xs leading-5 text-secondary-foreground/60">{current.description}</p>
             <a href={createProductWhatsAppUrl(current.name, "Jilbab homme")} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-primary hover:underline">
-              Commander ce modèle <MessageCircle className="size-4" />
+              Commander ce modèle <WhatsAppIcon className="size-4" />
             </a>
           </div>
         </div>

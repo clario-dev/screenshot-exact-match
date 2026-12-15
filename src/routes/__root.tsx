@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { MessageCircle } from "lucide-react";
+
 import { useEffect, type ReactNode } from "react";
 import { Toaster } from "sonner";
 
@@ -17,6 +17,7 @@ import { CinematicFooter } from "@/components/ui/motion-footer";
 import { SiteHeader } from "@/components/site-header";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 function NotFoundComponent() {
   return (
@@ -108,9 +109,9 @@ function RootComponent() {
         target="_blank"
         rel="noreferrer"
         aria-label="Contacter Touré Kawoura sur WhatsApp"
-        className="fixed bottom-5 right-5 z-40 flex size-13 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-elegant transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+        className="fixed bottom-5 right-5 z-40 flex size-14 items-center justify-center rounded-full transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
       >
-        <MessageCircle className="size-6" />
+        <WhatsAppIcon className="size-14 drop-shadow-[0_8px_20px_rgba(0,0,0,0.30)]" />
       </a>
       <Toaster position="bottom-center" richColors />
     </QueryClientProvider>

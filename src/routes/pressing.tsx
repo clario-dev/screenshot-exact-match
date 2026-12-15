@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Check, Droplets, MapPin, MessageCircle, Shirt, Sparkles } from "lucide-react";
+import { Check, Droplets, MapPin, Shirt, Sparkles } from "lucide-react";
 import type { FormEvent } from "react";
 import { toast } from "sonner";
 
@@ -7,6 +7,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { BOUTIQUE_ADDRESS, pressingPhoto, pressingServices, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createPressingWhatsAppUrl, createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export const Route = createFileRoute("/pressing")({
   head: () => ({ meta: pageMeta("Pressing à Parakou | Touré Kawoura", "Lavage, repassage, entretien des jilbabs, vêtements délicats et linge de maison à Parakou. Envoyez votre demande de pressing sur WhatsApp.") }),
@@ -39,7 +40,7 @@ function PressingPage() {
             <p className="mt-7 max-w-lg text-sm leading-7 text-secondary-foreground/65">Confiez-nous vos vêtements et votre linge. Une prestation attentive, de la réception à la finition, pour vous rendre des pièces prêtes à porter.</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#demande" className={buttonVariants({ size: "lg" })}>Faire une demande</a>
-              <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite un renseignement sur votre service de pressing.")} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "lightOutline", size: "lg" })}><MessageCircle /> {WHATSAPP_DISPLAY}</a>
+              <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite un renseignement sur votre service de pressing.")} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "lightOutline", size: "lg" })}><WhatsAppIcon className="size-5" /> {WHATSAPP_DISPLAY}</a>
             </div>
           </div>
           <div className="relative min-h-[420px] overflow-hidden lg:min-h-full">
@@ -78,7 +79,7 @@ function PressingPage() {
             <p className="mt-5 max-w-md text-sm leading-7 text-muted-foreground">Remplissez les informations ci-dessous. Votre demande sera préremplie dans WhatsApp pour être transmise à la boutique.</p>
             <div className="mt-8 space-y-4 border-t border-border pt-6 text-sm">
               <p className="flex gap-3"><MapPin className="size-5 shrink-0 text-primary" /><span>{BOUTIQUE_ADDRESS}</span></p>
-              <p className="flex gap-3"><MessageCircle className="size-5 shrink-0 text-primary" /><span>{WHATSAPP_DISPLAY}</span></p>
+              <p className="flex gap-3"><WhatsAppIcon className="size-5 shrink-0" /><span>{WHATSAPP_DISPLAY}</span></p>
             </div>
             <div className="mt-8 flex gap-5 text-xs text-muted-foreground">
               <span className="flex items-center gap-2"><Droplets className="size-4 text-primary" /> Lavage</span>
@@ -110,7 +111,7 @@ function PressingPage() {
               </select>
             </label>
             <div className="md:col-span-2">
-              <button type="submit" className={`${buttonVariants({ size: "lg" })} w-full`}><MessageCircle /> Envoyer ma demande sur WhatsApp</button>
+              <button type="submit" className={`${buttonVariants({ size: "lg" })} w-full`}><WhatsAppIcon className="size-5" /> Envoyer ma demande sur WhatsApp</button>
               <p className="mt-3 text-center text-[10px] leading-4 text-muted-foreground">Aucun paiement en ligne. La boutique confirme votre demande et les modalités avec vous.</p>
             </div>
           </form>

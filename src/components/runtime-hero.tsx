@@ -1,10 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useEffect, useRef } from "react";
 
 import heroPoster from "@/assets/hero-toure-kawoura.jpg.asset.json";
 import heroVideo from "@/assets/hero-toure-kawoura.mp4.asset.json";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import "./runtime-hero.css";
 
 type Particle = {
@@ -141,7 +142,7 @@ export function RuntimeHero() {
                 target="_blank"
                 rel="noreferrer"
               >
-                <MessageCircle aria-hidden="true" /> Parler à la boutique
+                <WhatsAppIcon className="size-5" /> Parler à la boutique
               </a>
             </div>
           </div>

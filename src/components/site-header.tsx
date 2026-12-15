@@ -1,11 +1,12 @@
 import { Link, useLocation } from "@tanstack/react-router";
-import { ChevronDown, Menu, MessageCircle, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logoAsset from "@/assets/toure-kawoura-logo.png.asset.json";
+import logoAsset from "@/assets/toure-kawoura-logo-transparent.png.asset.json";
 import { abayaPhoto, blueJilbabPhoto, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 const menuGroups = [
   {
@@ -59,7 +60,7 @@ export function SiteHeader() {
             rel="noreferrer"
             className="flex shrink-0 items-center gap-1.5 text-primary transition-opacity hover:opacity-75"
           >
-            <MessageCircle className="size-3" /> {WHATSAPP_DISPLAY}
+            <WhatsAppIcon className="size-3.5" /> {WHATSAPP_DISPLAY}
           </a>
         </div>
       </div>
@@ -164,7 +165,7 @@ export function SiteHeader() {
               rel="noreferrer"
               className="mt-6 flex items-center justify-center gap-2 bg-primary px-5 py-4 text-sm font-bold text-primary-foreground"
             >
-              <MessageCircle className="size-4" /> Commander sur WhatsApp
+              <WhatsAppIcon className="size-5" /> Commander sur WhatsApp
             </a>
           </nav>
         </div>

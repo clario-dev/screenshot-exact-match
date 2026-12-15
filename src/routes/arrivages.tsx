@@ -1,11 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { MessageCircle, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
 import { buttonVariants } from "@/components/ui/button";
 import { products } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export const Route = createFileRoute("/arrivages")({
   head: () => ({ meta: pageMeta("Nos arrivages | Touré Kawoura", "Découvrez les dernières nouveautés Touré Kawoura : vêtements, accessoires et tapis sélectionnés par la boutique à Parakou.") }),
@@ -23,7 +24,7 @@ function NewArrivalsPage() {
           <h1 className="mt-6 max-w-5xl font-display text-6xl leading-[0.88] md:text-9xl">Nos dernières<br /><span className="italic text-primary">nouveautés.</span></h1>
           <div className="mt-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <p className="max-w-lg text-sm leading-7 text-secondary-foreground/65">Découvrez en priorité les pièces récemment mises en avant par la boutique. Chaque commande se confirme simplement sur WhatsApp.</p>
-            <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite connaître vos dernières nouveautés disponibles.")} target="_blank" rel="noreferrer" className={buttonVariants({ size: "lg" })}><MessageCircle /> Demander les disponibilités</a>
+            <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite connaître vos dernières nouveautés disponibles.")} target="_blank" rel="noreferrer" className={buttonVariants({ size: "lg" })}><WhatsAppIcon className="size-5" /> Demander les disponibilités</a>
           </div>
         </div>
       </section>

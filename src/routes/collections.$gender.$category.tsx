@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 import ClothingRailHero, { type RailGarment } from "@/components/clothing-rail-hero";
 import { ProductCard } from "@/components/product-card";
@@ -7,6 +7,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { getCollection, getCollectionProducts } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export const Route = createFileRoute("/collections/$gender/$category")({
   beforeLoad: ({ params }) => {
@@ -58,7 +59,7 @@ function CollectionPage() {
               <p className="mt-6 max-w-lg text-sm leading-7 text-muted-foreground">{collection.description}</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="#modeles" className={buttonVariants({ size: "lg" })}>Voir la sélection <ArrowRight /></a>
-                <a href={createWhatsAppUrl(`Bonjour Touré Kawoura, je souhaite découvrir votre collection ${collection.name}.`)} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "outline", size: "lg" })}><MessageCircle /> Nous écrire</a>
+                <a href={createWhatsAppUrl(`Bonjour Touré Kawoura, je souhaite découvrir votre collection ${collection.name}.`)} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "outline", size: "lg" })}><WhatsAppIcon className="size-5" /> Nous écrire</a>
               </div>
             </div>
             <div className="relative h-[400px] overflow-hidden bg-muted md:h-[500px]">
@@ -88,7 +89,7 @@ function CollectionPage() {
             <p className="eyebrow text-primary">Besoin d’un conseil ?</p>
             <h2 className="mt-2 font-display text-3xl">Demandez la disponibilité et les tailles sur WhatsApp.</h2>
           </div>
-          <a href={createWhatsAppUrl(`Bonjour Touré Kawoura, je souhaite un conseil sur votre collection ${collection.name}.`)} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "dark", size: "lg" })}><MessageCircle /> Échanger avec la boutique</a>
+          <a href={createWhatsAppUrl(`Bonjour Touré Kawoura, je souhaite un conseil sur votre collection ${collection.name}.`)} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "dark", size: "lg" })}><WhatsAppIcon className="size-5" /> Échanger avec la boutique</a>
         </div>
       </section>
       <div className="container-luxe py-8"><Link to="/arrivages" className="inline-flex items-center gap-2 text-xs font-bold hover:text-primary">Découvrir aussi nos arrivages <ArrowRight className="size-4" /></Link></div>

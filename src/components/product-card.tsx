@@ -1,8 +1,9 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, MessageCircle } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 import type { Product } from "@/data/catalog";
 import { createProductWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 const collectionNames: Record<string, string> = {
   jilbab: "Jilbab",
@@ -50,7 +51,7 @@ export function ProductCard({ product }: { product: Product }) {
           rel="noreferrer"
           className="mt-4 inline-flex items-center justify-between border-t border-border pt-3 text-xs font-bold transition-colors hover:text-primary"
         >
-          Commander sur WhatsApp <MessageCircle className="size-4" />
+          Commander sur WhatsApp <WhatsAppIcon className="size-4" />
         </a>
       </div>
     </article>

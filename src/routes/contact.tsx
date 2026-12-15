@@ -1,11 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import type { FormEvent } from "react";
 import { toast } from "sonner";
 
 import { BOUTIQUE_ADDRESS, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createContactWhatsAppUrl, createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({ meta: pageMeta("Contact & adresse | Touré Kawoura Parakou", "Contactez Touré Kawoura à Petit Père, von du Collège Roger Lafia à Parakou. Commandes, collections et pressing sur WhatsApp au +229 95 55 37 63.") }),
@@ -57,7 +58,7 @@ function ContactPage() {
             <select name="subject" required defaultValue="" className="field-luxe mt-2"><option value="" disabled>Choisir un sujet</option><option>Commande d’un article</option><option>Disponibilité ou taille</option><option>Catalogue tapis</option><option>Service pressing</option><option>Autre demande</option></select>
           </label>
           <label className="text-xs font-semibold md:col-span-2">Message<textarea name="message" required rows={6} className="field-luxe mt-2 resize-none" placeholder="Décrivez votre demande…" /></label>
-          <button type="submit" className="inline-flex h-13 items-center justify-center gap-2 rounded-sm bg-primary px-7 text-sm font-semibold text-primary-foreground shadow-lift transition-all hover:-translate-y-0.5 hover:bg-primary/90 md:col-span-2"><MessageCircle className="size-4" /> Envoyer sur WhatsApp</button>
+          <button type="submit" className="inline-flex h-13 items-center justify-center gap-2 rounded-sm bg-primary px-7 text-sm font-semibold text-primary-foreground shadow-lift transition-all hover:-translate-y-0.5 hover:bg-primary/90 md:col-span-2"><WhatsAppIcon className="size-5" /> Envoyer sur WhatsApp</button>
         </form>
       </section>
     </>

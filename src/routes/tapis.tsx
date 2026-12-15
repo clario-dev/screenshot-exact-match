@@ -1,11 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { MessageCircle } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
 import { buttonVariants } from "@/components/ui/button";
 import { products, rugsPhoto } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export const Route = createFileRoute("/tapis")({
   head: () => ({ meta: pageMeta("Tapis | Touré Kawoura Parakou", "Explorez le catalogue de tapis Touré Kawoura à Parakou. Découvrez les modèles disponibles et demandez leur prix sur WhatsApp.") }),
@@ -22,7 +22,7 @@ function RugsPage() {
             <p className="eyebrow text-primary">La maison · Catalogue tapis</p>
             <h1 className="mt-5 font-display text-7xl leading-[0.86] md:text-9xl">L’art<br /><span className="italic text-primary">du sol.</span></h1>
             <p className="mt-7 max-w-md text-sm leading-7 text-secondary-foreground/65">Des motifs et des textures qui donnent du caractère à votre intérieur. Demandez les dimensions et les prix directement à la boutique.</p>
-            <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite découvrir vos tapis disponibles, leurs dimensions et leurs prix.")} target="_blank" rel="noreferrer" className={`${buttonVariants({ size: "lg" })} mt-8`}><MessageCircle /> Demander le catalogue</a>
+            <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite découvrir vos tapis disponibles, leurs dimensions et leurs prix.")} target="_blank" rel="noreferrer" className={`${buttonVariants({ size: "lg" })} mt-8`}><WhatsAppIcon className="size-5" /> Demander le catalogue</a>
           </div>
           <div className="relative h-[460px] overflow-hidden md:h-[540px]">
             <img src={rugsPhoto} alt="Tapis aux motifs délicats" className="size-full animate-fade object-cover" />

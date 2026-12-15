@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Droplets, MapPin, MessageCircle, Shirt, Sparkles } from "lucide-react";
+import { ArrowRight, Droplets, MapPin, Shirt, Sparkles } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
 import { RuntimeHero } from "@/components/runtime-hero";
@@ -8,6 +8,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { collections, pressingPhoto, products, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -85,7 +86,7 @@ function Index() {
               <span className="flex items-center gap-2"><Droplets className="size-4 text-primary" /> Lavage & entretien</span>
               <span className="flex items-center gap-2"><Shirt className="size-4 text-primary" /> Jilbabs & délicats</span>
               <span className="flex items-center gap-2"><Sparkles className="size-4 text-primary" /> Finition soignée</span>
-              <span className="flex items-center gap-2"><MessageCircle className="size-4 text-primary" /> Demande simple</span>
+              <span className="flex items-center gap-2"><WhatsAppIcon className="size-4" /> Demande simple</span>
             </div>
             <div className="mt-9"><Link to="/pressing" className={buttonVariants({ size: "lg" })}>Découvrir le pressing <ArrowRight /></Link></div>
           </div>
@@ -99,7 +100,7 @@ function Index() {
         <p className="mt-5 text-sm text-muted-foreground">Petit Père, von du Collège Roger Lafia · {WHATSAPP_DISPLAY}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link to="/contact" className={buttonVariants({ variant: "dark", size: "lg" })}>Nous trouver</Link>
-          <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite avoir plus d’informations sur votre boutique.")} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "outline", size: "lg" })}><MessageCircle /> Nous écrire</a>
+          <a href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite avoir plus d’informations sur votre boutique.")} target="_blank" rel="noreferrer" className={buttonVariants({ variant: "outline", size: "lg" })}><WhatsAppIcon className="size-5" /> Nous écrire</a>
         </div>
       </section>
     </>

@@ -9,3 +9,4 @@
 - [x] Créer la galerie de vidéos filtrables avec des médias et contenus originaux
 - [x] Refondre le pied de page selon le modèle fourni, avec grand mot-symbole interactif
 - [x] Vérifier les trois sections sur ordinateur et mobile, puis enregistrer la version
+- [x] Remplacer l’icône WhatsApp par la pastille fournie et mettre le logo de l’entête sans fond

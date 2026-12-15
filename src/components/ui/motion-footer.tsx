@@ -1,10 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, MapPin, MessageCircle } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { useEffect, useRef } from "react";
 
 import logoAsset from "@/assets/toure-kawoura-logo.png.asset.json";
 import { BOUTIQUE_ADDRESS, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { Wordmark } from "./wordmark";
 import "./motion-footer.css";
 
@@ -85,7 +86,7 @@ export function CinematicFooter() {
               <h3>Nous trouver</h3>
               <Link className="footer-link" to="/contact"><MapPin aria-hidden="true" /> Petit Père, Parakou</Link>
               <a className="footer-link" href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite avoir plus d’informations.")} target="_blank" rel="noreferrer">
-                <MessageCircle aria-hidden="true" /> {WHATSAPP_DISPLAY}
+                <WhatsAppIcon className="size-4" /> {WHATSAPP_DISPLAY}
               </a>
               <span className="footer-link">{BOUTIQUE_ADDRESS}</span>
               <span className="footer-link">Parakou · Bénin</span>
