@@ -4,11 +4,12 @@ import { getCollection } from "@/data/catalog";
 import { videoCategories, videoGalleryCards } from "@/data/video-gallery";
 
 describe("galerie vidéo Touré Kawoura", () => {
-  it("propose douze vidéos distinctes avec une image d’attente", () => {
+  it("propose douze médias distincts avec une image d’attente", () => {
     expect(videoGalleryCards).toHaveLength(12);
     expect(new Set(videoGalleryCards.map((card) => card.src)).size).toBe(12);
     for (const card of videoGalleryCards) {
-      expect(card.src).toMatch(/^\/__l5e\/assets-v1\/.+\.mp4$/);
+      if (card.staticImage) expect(card.src).toBe(card.poster);
+      else expect(card.src).toMatch(/^\/__l5e\/assets-v1\/.+\.mp4$/);
       expect(card.poster).toMatch(/^\/__l5e\/assets-v1\//);
     }
   });

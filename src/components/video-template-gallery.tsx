@@ -30,7 +30,7 @@ function VideoCard({ card }: { card: VideoGalleryCard }) {
   return (
     <li>
       <a className="video-template" href={card.href} aria-label={`Découvrir ${card.title}`}>
-        <video
+        {card.staticImage ? <img src={card.poster} alt="" loading="lazy" className="absolute inset-0 size-full object-contain" /> : <video
           ref={videoRef}
           src={card.src}
           poster={card.poster}
@@ -40,7 +40,7 @@ function VideoCard({ card }: { card: VideoGalleryCard }) {
           disablePictureInPicture
           preload="none"
           aria-hidden="true"
-        />
+        />}
         <span className="video-template__caption">
           <span className="video-template__eyebrow">{card.category}</span>
           <strong>{card.title}</strong>

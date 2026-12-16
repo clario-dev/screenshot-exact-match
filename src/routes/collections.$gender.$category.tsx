@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import ClothingRailHero, { type RailGarment } from "@/components/clothing-rail-hero";
 import { ProductCard } from "@/components/product-card";
+import SneakerProductHero from "@/components/ui/sneaker-product-hero";
 import { buttonVariants } from "@/components/ui/button";
 import { getCollection, getCollectionProducts } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
@@ -42,7 +43,7 @@ function CollectionPage() {
 
   return (
     <>
-      {isMenJilbab ? (
+      {gender === "hommes" && category === "chaussures" ? <SneakerProductHero collectionPage /> : isMenJilbab ? (
         <ClothingRailHero
           items={railItems}
           eyebrow="Collection homme · Le portant"
@@ -63,7 +64,7 @@ function CollectionPage() {
               </div>
             </div>
             <div className="relative h-[400px] overflow-hidden bg-muted md:h-[500px]">
-              <img src={collection.image} alt={collection.name} className="size-full animate-fade object-cover" />
+              <img src={collection.image} alt={collection.name} width={1000} height={1000} fetchPriority="high" className={`size-full animate-fade ${category === "chapeaux" ? "object-contain" : "object-cover"}`} />
               <span className="absolute bottom-0 left-0 bg-secondary px-5 py-4 text-[10px] font-semibold tracking-[0.2em] text-secondary-foreground uppercase">Touré Kawoura · Parakou</span>
             </div>
           </div>

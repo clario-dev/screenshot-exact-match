@@ -26,6 +26,14 @@ export function createProductWhatsAppUrl(productName: string, collectionName: st
   );
 }
 
+export function createShoeWhatsAppUrl(productName: string, size: string) {
+  return createWhatsAppUrl([
+    `Bonjour Touré Kawoura, je souhaite commander l’article « ${productName} » de la collection Chaussures homme.`,
+    ...(size.trim() ? [`Pointure souhaitée : ${size.trim()}`] : []),
+    "Pouvez-vous me confirmer le prix et la disponibilité ? Merci.",
+  ].join("\n"));
+}
+
 export function createPressingWhatsAppUrl(request: PressingRequest) {
   const message = [
     "Bonjour Touré Kawoura, je souhaite faire une demande de pressing.",

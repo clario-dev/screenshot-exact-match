@@ -11,3 +11,6 @@
 - [x] Vérifier les trois sections sur ordinateur et mobile, puis enregistrer la version
 - [x] Remplacer l’icône WhatsApp par la pastille fournie et mettre le logo de l’entête sans fond
 - [x] Ajouter et vérifier les copies des photos et logos consultables dans le dépôt Git
+- [x] Mettre à jour les chapeaux et chaussures avec les neuf photos fournies
+- [x] Créer la présentation interactive des chaussures inspirée du modèle joint
+- [ ] Vérifier la sélection, les commandes et l’affichage sur ordinateur et téléphone

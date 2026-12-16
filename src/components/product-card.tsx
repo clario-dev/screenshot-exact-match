@@ -22,7 +22,7 @@ export function ProductCard({ product }: { product: Product }) {
         src={product.image}
         alt={product.name}
         loading="lazy"
-        className="absolute inset-0 size-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
+        className={`absolute inset-0 size-full ${product.imageFit === "contain" ? "bg-card object-contain p-4" : "object-cover"} transition-transform duration-700 group-hover:scale-[1.035]`}
       />
       {product.isNew && <span className="absolute left-3 top-3 bg-primary px-3 py-1.5 text-[9px] font-bold tracking-[0.16em] text-primary-foreground uppercase">Nouveauté</span>}
       <span className="absolute bottom-3 right-3 flex size-9 items-center justify-center bg-background/90 opacity-0 transition-opacity group-hover:opacity-100">

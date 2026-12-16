@@ -4,6 +4,7 @@ import { ArrowRight, Droplets, MapPin, Shirt, Sparkles } from "lucide-react";
 import { ProductCard } from "@/components/product-card";
 import { RuntimeHero } from "@/components/runtime-hero";
 import { VideoTemplateGallery } from "@/components/video-template-gallery";
+import SneakerProductHero from "@/components/ui/sneaker-product-hero";
 import { buttonVariants } from "@/components/ui/button";
 import { collections, pressingPhoto, products, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { pageMeta } from "@/lib/seo";
@@ -27,6 +28,7 @@ function Index() {
     <>
       <RuntimeHero />
       <VideoTemplateGallery />
+      <SneakerProductHero />
 
       <section className="container-luxe py-20 md:py-28">
         <div className="grid gap-8 md:grid-cols-[0.75fr_1.25fr] md:items-end">

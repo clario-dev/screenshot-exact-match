@@ -1,7 +1,14 @@
 import abayaImage from "@/assets/abaya-kuwait-noire.webp.asset.json";
-import hatsImage from "@/assets/chapeaux-hommes.jpg.asset.json";
+import hatsImage from "@/assets/chapeau-brode-losanges.webp.asset.json";
+import geometricHat from "@/assets/chapeau-brode-geometrique.jpg.asset.json";
+import starHat from "@/assets/chapeau-brode-etoiles.webp.asset.json";
+import stripedHat from "@/assets/chapeau-brode-rayures.jpg.asset.json";
+import blueHat from "@/assets/chapeau-brode-bleu.jpg.asset.json";
 import womenShoesImage from "@/assets/chaussures-femmes.jpg.asset.json";
-import menShoesImage from "@/assets/chaussures-hommes.jpg.asset.json";
+import menShoesImage from "@/assets/chaussure-marche-noire.webp.asset.json";
+import greyShoe from "@/assets/chaussure-marche-grise.webp.asset.json";
+import brownShoe from "@/assets/chaussure-marche-marron.jpg.asset.json";
+import blueShoe from "@/assets/chaussure-marche-bleue.jpg.asset.json";
 import hijabImage from "@/assets/hijab.jpg.asset.json";
 import beigeJilbabImage from "@/assets/jilbab-homme-beige.jpg.asset.json";
 import blueJilbabImage from "@/assets/jilbab-homme-bleu.jpg.asset.json";
@@ -33,6 +40,7 @@ export type Product = {
   image: string;
   isNew?: boolean;
   price?: number;
+  imageFit?: "contain";
 };
 
 export const collections: Collection[] = [
@@ -60,7 +68,7 @@ export const collections: Collection[] = [
     category: "chapeaux",
     name: "Chapeaux hommes",
     shortName: "Chapeaux",
-    description: "La touche finale qui structure une tenue, du quotidien aux occasions habillées.",
+    description: "Chapeaux traditionnels brodés : motifs géométriques, jeux de rayures et nuances de bleu pour accompagner vos tenues.",
     image: hatsImage.url,
   },
   {
@@ -137,13 +145,17 @@ export const products: Product[] = [
     isNew: true,
   },
   {
-    id: "sneakers-terra",
-    name: "Sneakers Terra",
-    description: "Une sneaker aux tons chauds, facile à porter au quotidien.",
+    id: "chaussure-marche-noire",
+    name: "Chaussure de marche noire",
+    description: "Une ligne sans lacets, un dessus sombre et une semelle contrastée.",
     gender: "hommes",
     category: "chaussures",
     image: menShoesImage.url,
+    imageFit: "contain",
   },
+  { id: "chaussure-marche-grise", name: "Chaussure de marche grise", description: "Une teinte grise et une silhouette sportive facile à associer.", gender: "hommes", category: "chaussures", image: greyShoe.url, imageFit: "contain" },
+  { id: "chaussure-marche-marron", name: "Chaussure de marche marron", description: "Des tons terre et une semelle claire pour une allure décontractée.", gender: "hommes", category: "chaussures", image: brownShoe.url, imageFit: "contain" },
+  { id: "chaussure-marche-bleue", name: "Chaussure de marche bleue", description: "Un bleu affirmé, souligné par une semelle claire.", gender: "hommes", category: "chaussures", image: blueShoe.url, imageFit: "contain" },
   {
     id: "escarpins-flora",
     name: "Escarpins Flora",
@@ -153,13 +165,18 @@ export const products: Product[] = [
     image: womenShoesImage.url,
   },
   {
-    id: "casquette-essential",
-    name: "Casquette Essential",
-    description: "Une casquette intemporelle au style sobre et contemporain.",
+    id: "chapeau-brode-losanges",
+    name: "Chapeau brodé à losanges",
+    description: "Un chapeau sombre, rythmé par de fines broderies en losanges.",
     gender: "hommes",
     category: "chapeaux",
     image: hatsImage.url,
+    imageFit: "contain",
   },
+  { id: "chapeau-brode-geometrique", name: "Chapeau brodé géométrique", description: "Des motifs bleus réguliers sur un fond sombre.", gender: "hommes", category: "chapeaux", image: geometricHat.url, imageFit: "contain" },
+  { id: "chapeau-brode-etoiles", name: "Chapeau brodé à étoiles", description: "Une forme cylindrique et des motifs étoilés délicatement brodés.", gender: "hommes", category: "chapeaux", image: starHat.url, imageFit: "contain" },
+  { id: "chapeau-brode-rayures", name: "Chapeau brodé à rayures", description: "Des lignes verticales et des détails bleus sur une base sombre.", gender: "hommes", category: "chapeaux", image: stripedHat.url, imageFit: "contain" },
+  { id: "chapeau-brode-bleu", name: "Chapeau brodé bleu", description: "Une palette de bleus et des frises géométriques.", gender: "hommes", category: "chapeaux", image: blueHat.url, imageFit: "contain" },
   {
     id: "montre-heritage",
     name: "Montre Héritage",

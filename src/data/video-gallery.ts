@@ -1,5 +1,5 @@
 import abayaPoster from "@/assets/abaya-kuwait-noire.webp.asset.json";
-import hatsPoster from "@/assets/chapeaux-hommes.jpg.asset.json";
+import hatsPoster from "@/assets/chapeau-brode-losanges.webp.asset.json";
 import womenShoesPoster from "@/assets/chaussures-femmes.jpg.asset.json";
 import menShoesPoster from "@/assets/chaussures-hommes.jpg.asset.json";
 import hijabPoster from "@/assets/hijab.jpg.asset.json";
@@ -10,7 +10,6 @@ import watchesPoster from "@/assets/montres.jpg.asset.json";
 import pressingPoster from "@/assets/pressing.jpg.asset.json";
 import rugsPoster from "@/assets/tapis.jpg.asset.json";
 import abayaVideo from "@/assets/video-abaya.mp4.asset.json";
-import essentialVideo from "@/assets/video-essential.mp4.asset.json";
 import floraVideo from "@/assets/video-flora.mp4.asset.json";
 import heritageVideo from "@/assets/video-heritage.mp4.asset.json";
 import hijabVideo from "@/assets/video-hijab.mp4.asset.json";
@@ -44,6 +43,7 @@ export type VideoGalleryCard = {
   href: GalleryPath;
   src: string;
   poster: string;
+  staticImage?: boolean;
 };
 
 export const videoGalleryCards: VideoGalleryCard[] = [
@@ -56,7 +56,7 @@ export const videoGalleryCards: VideoGalleryCard[] = [
   { id: "flora", title: "Escarpins Flora", subtitle: "Motif floral · Allure affirmée", category: "Chaussures", href: "/collections/femmes/chaussures", src: floraVideo.url, poster: womenShoesPoster.url },
   { id: "ottoman", title: "Tapis Ottoman", subtitle: "Motifs délicats · Esprit maison", category: "Maison & soin", href: "/tapis", src: ottomanVideo.url, poster: rugsPoster.url },
   { id: "sahara", title: "Jilbab Sahara", subtitle: "Teinte naturelle · Col brodé", category: "Hommes", href: "/collections/hommes/jilbab", src: saharaVideo.url, poster: beigePoster.url },
-  { id: "essential", title: "Casquette Essential", subtitle: "Sobre · Style contemporain", category: "Accessoires", href: "/collections/hommes/chapeaux", src: essentialVideo.url, poster: hatsPoster.url },
+  { id: "essential", title: "Chapeaux brodés", subtitle: "Motifs · Tradition & allure", category: "Accessoires", href: "/collections/hommes/chapeaux", src: hatsPoster.url, poster: hatsPoster.url, staticImage: true },
   { id: "soin", title: "Soin expert", subtitle: "Lavage · Repassage · Finitions", category: "Maison & soin", href: "/pressing", src: soinVideo.url, poster: pressingPoster.url },
   { id: "sapphire-detail", title: "Détail Sapphire", subtitle: "Finitions · Allure en mouvement", category: "Hommes", href: "/collections/hommes/jilbab", src: sapphireDetailVideo.url, poster: bluePoster.url },
 ];
