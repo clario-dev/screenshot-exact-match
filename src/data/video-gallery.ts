@@ -1,5 +1,5 @@
 import abayaPoster from "@/assets/abaya-kuwait-noire.webp.asset.json";
-import hatsPoster from "@/assets/chapeau-brode-losanges.webp.asset.json";
+import hatsPoster from "@/assets/chapeau-brode-rayures.jpg.asset.json";
 import womenShoesPoster from "@/assets/chaussures-femmes.jpg.asset.json";
 import menShoesPoster from "@/assets/chaussures-hommes.jpg.asset.json";
 import hijabPoster from "@/assets/hijab.jpg.asset.json";

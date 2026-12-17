@@ -77,7 +77,7 @@ function CollectionPage() {
             <p className="eyebrow text-primary">La sélection</p>
             <h2 className="mt-2 font-display text-4xl md:text-5xl">Nos modèles</h2>
           </div>
-          <p className="text-xs text-muted-foreground">{items.length} {items.length > 1 ? "modèles présentés" : "modèle présenté"} · Prix sur demande</p>
+          <p className="text-xs text-muted-foreground">{items.length} {items.length > 1 ? "modèles présentés" : "modèle présenté"} · {gender === "hommes" && category === "chaussures" ? "15 000 FCFA" : "Prix sur demande"}</p>
         </div>
         <div className="mt-10 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((product) => <ProductCard key={product.id} product={product} />)}

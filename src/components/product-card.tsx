@@ -51,7 +51,7 @@ export function ProductCard({ product }: { product: Product }) {
           rel="noreferrer"
           className="mt-4 inline-flex items-center justify-between border-t border-border pt-3 text-xs font-bold transition-colors hover:text-primary"
         >
-          Commander sur WhatsApp <WhatsAppIcon className="size-4" />
+          Acheter maintenant <WhatsAppIcon className="size-4" />
         </a>
       </div>
     </article>

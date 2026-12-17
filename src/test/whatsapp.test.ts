@@ -1,8 +1,16 @@
 import { describe, expect, it } from "vitest";
 
 import { createPressingWhatsAppUrl, createProductWhatsAppUrl } from "@/lib/whatsapp";
+import { products } from "@/data/catalog";
 
 describe("Commandes WhatsApp", () => {
+  it("formule la volonté d’achat avec le nom de chaque produit", () => {
+    for (const product of products) {
+      const message = new URL(createProductWhatsAppUrl(product.name, product.category)).searchParams.get("text");
+      expect(message).toContain("je souhaite acheter maintenant");
+      expect(message).toContain(`« ${product.name} »`);
+    }
+  });
   it("envoie chaque commande au numéro de la boutique avec l’article demandé", () => {
     const url = createProductWhatsAppUrl("Jilbab Sapphire", "Jilbab homme");
 

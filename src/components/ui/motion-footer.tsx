@@ -58,11 +58,11 @@ export function CinematicFooter() {
             </Link>
             <a
               className="footer-cta-link"
-              href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite passer une commande.")}
+              href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite acheter un article de votre boutique. Pouvez-vous m’aider à choisir mon produit et finaliser mon achat ?")}
               target="_blank"
               rel="noreferrer"
             >
-              Commander sur WhatsApp <ArrowUpRight aria-hidden="true" />
+              Acheter maintenant <ArrowUpRight aria-hidden="true" />
             </a>
             <p className="footer-copyright">© TOURÉ KAWOURA 2026</p>
           </div>

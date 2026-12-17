@@ -41,17 +41,17 @@ export default function SneakerProductHero({ collectionPage = false }: { collect
         </div>
         <div className="flex min-w-0 flex-col justify-center">
           <p className="eyebrow text-primary">Le pas juste · La sélection homme</p>
-          <Heading className="mt-4 font-display text-5xl leading-[0.98] md:text-7xl">L’allure commence<br /><span className="italic">à vos pieds.</span></Heading>
+          <Heading className="mt-4 font-display text-5xl leading-[0.98] md:text-7xl">Skechers<br /><span className="italic">GO WALK.</span></Heading>
           <p className="mt-5 max-w-lg text-sm leading-7 text-muted-foreground">Quatre teintes, une ligne décontractée. Découvrez les chaussures de la boutique et choisissez le modèle qui accompagne votre quotidien.</p>
           <div className="mt-8 border-y border-border py-5" aria-live="polite" aria-atomic="true">
             <h3 className="font-display text-3xl">{shoe.name}</h3>
             <p className="mt-2 text-sm leading-6 text-muted-foreground">{shoe.description}</p>
-            <p className="mt-3 text-sm font-semibold">Prix sur demande</p>
+            <p className="mt-3 text-sm font-semibold">{shoe.price?.toLocaleString("fr-FR")} FCFA</p>
           </div>
           <label className="mt-6 text-xs font-bold" htmlFor={collectionPage ? "shoe-size-collection" : "shoe-size-home"}>Votre pointure (facultatif)</label>
           <input id={collectionPage ? "shoe-size-collection" : "shoe-size-home"} value={size} onChange={(event) => setSize(event.target.value)} maxLength={20} placeholder="Indiquez votre pointure" className="field-luxe mt-2" />
           <p className="mt-3 text-xs leading-5 text-muted-foreground">Disponibilité et pointures à confirmer avec la boutique.</p>
-          <a href={createShoeWhatsAppUrl(shoe.name, size)} target="_blank" rel="noreferrer" className={`${buttonVariants({ variant: "dark", size: "lg" })} mt-6 w-full`}><WhatsAppIcon className="size-5" /> Demander ce modèle</a>
+          <a href={createShoeWhatsAppUrl(shoe.name, size)} target="_blank" rel="noreferrer" className={`${buttonVariants({ variant: "dark", size: "lg" })} mt-6 w-full`}><WhatsAppIcon className="size-5" /> Acheter</a>
           {collectionPage ? <a href="#modeles" className="mt-5 inline-flex items-center gap-2 text-xs font-bold">Voir tous les modèles <ArrowRight className="size-4" /></a> : <Link to="/collections/$gender/$category" params={{ gender: "hommes", category: "chaussures" }} className="mt-5 inline-flex items-center gap-2 text-xs font-bold">Explorer les chaussures homme <ArrowRight className="size-4" /></Link>}
         </div>
       </div>

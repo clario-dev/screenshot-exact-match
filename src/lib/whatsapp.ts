@@ -1,4 +1,4 @@
-import { WHATSAPP_NUMBER } from "@/data/catalog";
+import { SHOE_PRICE, WHATSAPP_NUMBER } from "@/data/catalog";
 
 export type PressingRequest = {
   name: string;
@@ -22,15 +22,15 @@ export function createWhatsAppUrl(message: string) {
 
 export function createProductWhatsAppUrl(productName: string, collectionName: string) {
   return createWhatsAppUrl(
-    `Bonjour Touré Kawoura, je souhaite commander l’article « ${productName} » de la collection ${collectionName}. Est-il disponible ? Merci.`,
+    `Bonjour Touré Kawoura, je souhaite acheter maintenant l’article « ${productName} » de la collection ${collectionName}. Merci de me confirmer sa disponibilité et les modalités d’achat.`,
   );
 }
 
 export function createShoeWhatsAppUrl(productName: string, size: string) {
   return createWhatsAppUrl([
-    `Bonjour Touré Kawoura, je souhaite commander l’article « ${productName} » de la collection Chaussures homme.`,
+    `Bonjour Touré Kawoura, je souhaite acheter l’article « ${productName} » de la collection Chaussures homme au prix de ${SHOE_PRICE.toLocaleString("fr-FR")} FCFA.`,
     ...(size.trim() ? [`Pointure souhaitée : ${size.trim()}`] : []),
-    "Pouvez-vous me confirmer le prix et la disponibilité ? Merci.",
+    "Pouvez-vous me confirmer la disponibilité et les modalités d’achat ? Merci.",
   ].join("\n"));
 }
 

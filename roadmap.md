@@ -13,4 +13,8 @@
 - [x] Ajouter et vérifier les copies des photos et logos consultables dans le dépôt Git
 - [x] Mettre à jour les chapeaux et chaussures avec les neuf photos fournies
 - [x] Créer la présentation interactive des chaussures inspirée du modèle joint
-- [ ] Vérifier la sélection, les commandes et l’affichage sur ordinateur et téléphone
+- [x] Vérifier la sélection, les commandes et l’affichage sur ordinateur et téléphone
+- [x] Retirer les chapeaux bleu et géométrique et utiliser le chapeau à rayures en couverture
+- [x] Afficher Skechers et le prix de 15 000 FCFA pour les quatre chaussures
+- [x] Remplacer les boutons Commander sur WhatsApp par Acheter maintenant et vérifier les messages par produit
+- [ ] Reproduire exactement le modèle chaussures — en attente du composant complet ou du lien du modèle

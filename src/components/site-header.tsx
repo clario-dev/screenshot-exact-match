@@ -160,12 +160,12 @@ export function SiteHeader() {
             <MobileLink to="/pressing" label="Pressing" accent />
             <MobileLink to="/contact" label="Contact" />
             <a
-              href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite avoir plus d’informations.")}
+              href={createWhatsAppUrl("Bonjour Touré Kawoura, je souhaite acheter un article de votre boutique. Pouvez-vous m’aider à choisir mon produit et finaliser mon achat ?")}
               target="_blank"
               rel="noreferrer"
               className="mt-6 flex items-center justify-center gap-2 bg-primary px-5 py-4 text-sm font-bold text-primary-foreground"
             >
-              <WhatsAppIcon className="size-5" /> Commander sur WhatsApp
+              <WhatsAppIcon className="size-5" /> Acheter maintenant
             </a>
           </nav>
         </div>
