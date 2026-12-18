@@ -1,60 +1,90 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Minus, Plus } from "lucide-react";
-import { useState } from "react";
-
-import { buttonVariants } from "@/components/ui/button";
-import { WhatsAppIcon } from "@/components/whatsapp-icon";
+import * as Dialog from "@radix-ui/react-dialog";
+import { ArrowLeft, ArrowRight, Heart, Pause, Play, X } from "lucide-react";
+import { useState, type CSSProperties, type PointerEvent } from "react";
+import { useHydrated } from "@tanstack/react-router";
 import { getCollectionProducts } from "@/data/catalog";
 import { createShoeWhatsAppUrl } from "@/lib/whatsapp";
+import black from "@/assets/skechers-detouree-noire.png.asset.json";
+import grey from "@/assets/skechers-detouree-grise.png.asset.json";
+import brown from "@/assets/skechers-detouree-marron.png.asset.json";
+import blue from "@/assets/skechers-detouree-bleue.png.asset.json";
+import "./sneaker-product-hero.css";
 
-const shoeModels = getCollectionProducts("hommes", "chaussures");
-const colours = ["Noir", "Gris", "Marron", "Bleu"];
+const models = getCollectionProducts("hommes", "chaussures");
+const looks = [
+  { name: "Noir", tint: "#7fd8bd", swatch: "#1d1d1f", image: black.url },
+  { name: "Gris", tint: "#ff9f6e", swatch: "#e4e4e4", image: grey.url },
+  { name: "Marron", tint: "#dba778", swatch: "#76513b", image: brown.url },
+  { name: "Bleu", tint: "#5b7cff", swatch: "#2f4fd0", image: blue.url },
+];
+type Vars = CSSProperties & { [key: `--${string}`]: string | number };
 
 export default function SneakerProductHero({ collectionPage = false }: { collectionPage?: boolean }) {
-  const [selected, setSelected] = useState(0);
-  const [zoomed, setZoomed] = useState(false);
+  const [selected, setSelected] = useState(1);
   const [size, setSize] = useState("");
-  const shoe = shoeModels[selected];
-  if (!shoe) return null;
+  const [liked, setLiked] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const [viewer, setViewer] = useState(false);
+  const [zoom, setZoom] = useState(false);
+  const [loupe, setLoupe] = useState(false);
+  const [pointer, setPointer] = useState({ x: 50, y: 50 });
+  const hydrated = useHydrated();
+  const shoe = models[selected];
+  const look = looks[selected];
+  if (!shoe || !look) return null;
   const Heading = collectionPage ? "h1" : "h2";
-
+  function choose(index: number) { setSelected(index); setZoom(false); setLoupe(false); }
+  function move(event: PointerEvent<HTMLDivElement>) {
+    const box = event.currentTarget.getBoundingClientRect();
+    setPointer({ x: Math.max(0, Math.min(100, (event.clientX - box.left) / box.width * 100)), y: Math.max(0, Math.min(100, (event.clientY - box.top) / box.height * 100)) });
+  }
   return (
-    <section aria-label="La sélection chaussures" className="border-y border-border bg-card">
-      <div className="container-luxe grid gap-8 py-12 md:py-20 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
-        <div className="min-w-0">
-          <div className="relative isolate flex aspect-[6/5] items-center justify-center overflow-hidden rounded-2xl border border-border bg-card">
-            <span aria-hidden="true" className="absolute left-6 top-5 font-display text-6xl italic text-muted md:text-8xl">En mouvement.</span>
-            <img key={shoe.id} src={shoe.image} alt={shoe.name} width={1000} height={1000} loading={collectionPage ? "eager" : "lazy"} fetchPriority={collectionPage ? "high" : "auto"} className={`relative size-full object-contain p-8 transition-transform duration-500 motion-reduce:transition-none md:p-14 ${zoomed ? "scale-150" : "scale-100"}`} />
-            <div className="absolute bottom-5 left-5 rounded-full bg-background/95 px-4 py-2 text-[10px] font-semibold tracking-widest uppercase">Touré Kawoura · Homme</div>
-            <button type="button" aria-label={zoomed ? "Réduire la photo" : "Agrandir la photo"} aria-pressed={zoomed} onClick={() => setZoomed(!zoomed)} className="absolute bottom-4 right-4 flex size-11 items-center justify-center rounded-full border border-border bg-card text-foreground focus-visible:outline-2 focus-visible:outline-ring">
-              {zoomed ? <Minus className="size-4" /> : <Plus className="size-4" />}
-            </button>
+    <section aria-label="La sélection chaussures" className="tk-sneaker" data-paused={paused} style={{ "--snp-tint": look.tint, "--mx": `${(pointer.x - 50) / 8}%`, "--my": `${(pointer.y - 50) / 8}%` } as Vars}>
+      {looks.map((item, i) => <span key={item.name} aria-hidden="true" className="snp-bg" data-on={i === selected} style={{ "--t": item.tint } as Vars} />)}
+      <div className="snp-body">
+        <div className="snp-info">
+          <p className="snp-eyebrow">Chaussures homme</p>
+          <Heading className="snp-title">Skechers<br />GO WALK</Heading>
+          <p className="snp-desc">{shoe.description} Quatre couleurs pour accompagner votre quotidien. Choisissez votre modèle et contactez Touré Kawoura pour l’acheter.</p>
+          <div className="snp-thumbs" aria-label="Photos des modèles">
+            {looks.map((item, i) => <button key={item.name} type="button" className="snp-thumb" aria-label={`Voir la photo ${item.name}`} onClick={() => { choose(i); setViewer(true); }}><img src={item.image} alt="" width={120} height={75} loading="lazy" /></button>)}
           </div>
-          <div className="mt-4 grid grid-cols-4 gap-2 md:gap-3" aria-label="Photos des modèles">
-            {shoeModels.map((model, index) => (
-              <button key={model.id} type="button" aria-label={`Choisir le modèle ${colours[index]}`} aria-pressed={selected === index} onClick={() => { setSelected(index); setZoomed(false); }} className={`min-w-0 overflow-hidden rounded-xl border p-2 text-center transition-colors focus-visible:outline-2 focus-visible:outline-ring ${selected === index ? "border-primary bg-background" : "border-border bg-card"}`}>
-                <img src={model.image} alt="" width={160} height={120} loading="lazy" className="aspect-[4/3] w-full object-contain" />
-                <span className="mt-1 block text-xs font-semibold">{colours[index]}</span>
-              </button>
-            ))}
-          </div>
+          {collectionPage ? <a href="#modeles" className="snp-link">Tous les modèles <ArrowRight size={14} /></a> : <Link to="/collections/$gender/$category" params={{ gender: "hommes", category: "chaussures" }} className="snp-link">Collection homme <ArrowRight size={14} /></Link>}
         </div>
-        <div className="flex min-w-0 flex-col justify-center">
-          <p className="eyebrow text-primary">Le pas juste · La sélection homme</p>
-          <Heading className="mt-4 font-display text-5xl leading-[0.98] md:text-7xl">Skechers<br /><span className="italic">GO WALK.</span></Heading>
-          <p className="mt-5 max-w-lg text-sm leading-7 text-muted-foreground">Quatre teintes, une ligne décontractée. Découvrez les chaussures de la boutique et choisissez le modèle qui accompagne votre quotidien.</p>
-          <div className="mt-8 border-y border-border py-5" aria-live="polite" aria-atomic="true">
-            <h3 className="font-display text-3xl">{shoe.name}</h3>
-            <p className="mt-2 text-sm leading-6 text-muted-foreground">{shoe.description}</p>
-            <p className="mt-3 text-sm font-semibold">{shoe.price?.toLocaleString("fr-FR")} FCFA</p>
+        <div className="snp-stage" onPointerMove={move} onPointerDown={(event) => { if (event.pointerType === "mouse") { event.currentTarget.setPointerCapture(event.pointerId); setLoupe(true); } }} onPointerUp={() => setLoupe(false)} onPointerCancel={() => setLoupe(false)} onPointerLeave={() => setLoupe(false)}>
+          <span key={`word-${selected}`} className="snp-word" aria-hidden="true">{look.name}</span>
+          <span className="snp-floor" aria-hidden="true" />
+          <div className="snp-reflects" aria-hidden="true"><img key={look.image} src={look.image} alt="" width={1200} height={750} loading="lazy" className="snp-shoe snp-reflect" /></div>
+          <div className="snp-float"><div className="snp-tilt" style={{ transform: paused ? "none" : `perspective(1000px) rotateX(${(50 - pointer.y) / 18}deg) rotateY(${(pointer.x - 50) / 18}deg)` }}>
+            <img key={look.image} src={look.image} alt={shoe.name} width={1200} height={750} loading={collectionPage ? "eager" : "lazy"} fetchPriority={collectionPage ? "high" : "auto"} draggable={false} className="snp-shoe snp-main-shoe" />
+            <span aria-hidden="true" className="snp-shoe snp-sheen" style={{ maskImage: `url("${look.image}")` }} />
+          </div></div>
+          <span aria-hidden="true" className="snp-loupe" data-on={loupe} style={{ left: `${pointer.x}%`, top: `${pointer.y}%`, backgroundImage: `url("${look.image}")`, backgroundPosition: `${pointer.x}% ${pointer.y}%` }} />
+          <button type="button" className="snp-hint" onClick={() => setViewer(true)}>Maintenir pour zoomer · Voir en grand</button>
+        </div>
+        <div className="snp-buy">
+          <label className="snp-label" htmlFor={collectionPage ? "shoe-size-collection" : "shoe-size-home"}>POINTURE</label>
+          <input id={collectionPage ? "shoe-size-collection" : "shoe-size-home"} aria-label="Votre pointure (facultatif)" className="snp-size-input" value={size} onChange={(event) => setSize(event.target.value)} maxLength={20} placeholder="Votre pointure" />
+          <p className="snp-stock">Disponibilité à confirmer</p>
+          <div className="snp-row"><span className="snp-label">PRIX</span><span key={selected} className="snp-price">15 000 <small>FCFA</small></span></div>
+          <span className="snp-label snp-colour">COULEUR</span>
+          <div className="snp-swatches" role="group" aria-label="Couleur">
+            {looks.map((item, i) => <button key={item.name} type="button" className="snp-swatch" aria-label={`Choisir le modèle ${item.name}`} aria-pressed={i === selected} style={{ "--sw": item.swatch } as Vars} onClick={() => choose(i)} />)}
           </div>
-          <label className="mt-6 text-xs font-bold" htmlFor={collectionPage ? "shoe-size-collection" : "shoe-size-home"}>Votre pointure (facultatif)</label>
-          <input id={collectionPage ? "shoe-size-collection" : "shoe-size-home"} value={size} onChange={(event) => setSize(event.target.value)} maxLength={20} placeholder="Indiquez votre pointure" className="field-luxe mt-2" />
-          <p className="mt-3 text-xs leading-5 text-muted-foreground">Disponibilité et pointures à confirmer avec la boutique.</p>
-          <a href={createShoeWhatsAppUrl(shoe.name, size)} target="_blank" rel="noreferrer" className={`${buttonVariants({ variant: "dark", size: "lg" })} mt-6 w-full`}><WhatsAppIcon className="size-5" /> Acheter</a>
-          {collectionPage ? <a href="#modeles" className="mt-5 inline-flex items-center gap-2 text-xs font-bold">Voir tous les modèles <ArrowRight className="size-4" /></a> : <Link to="/collections/$gender/$category" params={{ gender: "hommes", category: "chaussures" }} className="mt-5 inline-flex items-center gap-2 text-xs font-bold">Explorer les chaussures homme <ArrowRight className="size-4" /></Link>}
+          <p className="snp-model" aria-live="polite">{shoe.name}</p>
+          <div className="snp-actions">
+            <a className="snp-cta" href={createShoeWhatsAppUrl(shoe.name, size)} target="_blank" rel="noreferrer">Acheter</a>
+            <button type="button" className="snp-like" aria-label="J’aime ce modèle" aria-pressed={liked} onClick={() => setLiked(!liked)}><Heart size={24} />{liked && <span className="snp-burst" aria-hidden="true">{Array.from({ length: 6 }, (_, i) => <Heart key={i} size={12} style={{ "--i": i } as Vars} />)}</span>}</button>
+          </div>
+          {hydrated && <button type="button" className="snp-pause" onClick={() => setPaused(!paused)}>{paused ? <Play size={12} /> : <Pause size={12} />}{paused ? "Reprendre les animations" : "Pause des animations"}</button>}
         </div>
       </div>
+      <Dialog.Root open={viewer} onOpenChange={setViewer}><Dialog.Portal><Dialog.Overlay className="snp-scrim" /><Dialog.Content className="snp-viewer" aria-describedby={undefined}>
+        <Dialog.Title className="snp-viewer-title">{shoe.name}</Dialog.Title>
+        <div className="snp-frame" style={{ "--snp-tint": look.tint } as Vars}><button type="button" aria-label={zoom ? "Réduire la photo" : "Agrandir la photo"} aria-pressed={zoom} className="snp-zoom" onClick={() => setZoom(!zoom)}><img src={look.image} alt={shoe.name} width={1200} height={750} style={{ transform: zoom ? "scale(1.8)" : "none" }} /></button></div>
+        <div className="snp-vbar"><button type="button" aria-label="Modèle précédent" onClick={() => choose((selected + 3) % 4)}><ArrowLeft /></button><span>{selected + 1} / 4 · Cliquer pour zoomer</span><button type="button" aria-label="Modèle suivant" onClick={() => choose((selected + 1) % 4)}><ArrowRight /></button><Dialog.Close aria-label="Fermer la photo"><X /></Dialog.Close></div>
+      </Dialog.Content></Dialog.Portal></Dialog.Root>
     </section>
   );
 }

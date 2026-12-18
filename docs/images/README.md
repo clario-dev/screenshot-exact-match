@@ -10,4 +10,4 @@ Ce dossier contient les fichiers image originaux du site pour consultation dans 
 
 Le favicon est déjà consultable dans [`public/favicon.png`](../../public/favicon.png). Les vidéos ne sont pas incluses dans ce dossier.
 
-Ces copies ne sont pas utilisées par le site, qui continue de charger les mêmes images hébergées par Lovable. Lorsqu’une image du site est remplacée, actualisez aussi sa copie ici.
+Ces copies ne sont pas utilisées par le site, qui continue de charger les mêmes images hébergées par Lovable. Toutes les nouvelles images, y compris les versions détourées, doivent être copiées ici. Le test `git-images.test.ts` vérifie que chaque image CDN possède une copie de même taille dans ce dossier. Les images directement servies depuis `public` sont déjà consultables dans le dépôt.

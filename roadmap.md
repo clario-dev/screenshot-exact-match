@@ -17,4 +17,5 @@
 - [x] Retirer les chapeaux bleu et géométrique et utiliser le chapeau à rayures en couverture
 - [x] Afficher Skechers et le prix de 15 000 FCFA pour les quatre chaussures
 - [x] Remplacer les boutons Commander sur WhatsApp par Acheter maintenant et vérifier les messages par produit
-- [ ] Reproduire exactement le modèle chaussures — en attente du composant complet ou du lien du modèle
+- [x] Reproduire la présentation et les animations du modèle chaussures fourni par lien
+- [x] Vérifier toutes les images actuelles et ajouter un contrôle pour les futures copies dans le dépôt GitHub
