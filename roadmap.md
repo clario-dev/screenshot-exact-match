@@ -19,3 +19,7 @@
 - [x] Remplacer les boutons Commander sur WhatsApp par Acheter maintenant et vérifier les messages par produit
 - [x] Reproduire la présentation et les animations du modèle chaussures fourni par lien
 - [x] Vérifier toutes les images actuelles et ajouter un contrôle pour les futures copies dans le dépôt GitHub
+
+- [x] Auditer et migrer les images, vidéos et polices originales vers public
+- [x] Vérifier les fichiers, les pages et le build de production
+- [x] Enregistrer les ressources et documenter les limites GitHub et Hostinger

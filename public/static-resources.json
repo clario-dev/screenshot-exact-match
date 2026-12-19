@@ -1,0 +1,422 @@
+[
+  {
+    "name": "abaya-kuwait-noire.webp",
+    "url": "/images/catalogue/abaya-kuwait-noire.webp",
+    "size": 33980,
+    "sha256": "703cd0d20de5bbb5f6d74b7a126c78e765010f00ae91a19763a62e5ebb72bce9",
+    "kind": "image",
+    "pointer": "abaya-kuwait-noire.webp.asset.json"
+  },
+  {
+    "name": "chapeau-brode-bleu.jpg",
+    "url": "/images/catalogue/chapeau-brode-bleu.jpg",
+    "size": 34674,
+    "sha256": "7dc40d73015ee6e982585b74c5be9ca1742bfc8b87bffc4c86e8f63d492a666b",
+    "kind": "image",
+    "pointer": "chapeau-brode-bleu.jpg.asset.json"
+  },
+  {
+    "name": "chapeau-brode-etoiles.webp",
+    "url": "/images/catalogue/chapeau-brode-etoiles.webp",
+    "size": 96530,
+    "sha256": "e13daa988e3d2ad114b34fefe148528d759b8257d1d91bf8c072841061c50ee6",
+    "kind": "image",
+    "pointer": "chapeau-brode-etoiles.webp.asset.json"
+  },
+  {
+    "name": "chapeau-brode-geometrique.jpg",
+    "url": "/images/catalogue/chapeau-brode-geometrique.jpg",
+    "size": 35141,
+    "sha256": "d8a8c2ded87a1b237702371c9549570bcfec57b2da31b1c41b7db32d3fa62d2c",
+    "kind": "image",
+    "pointer": "chapeau-brode-geometrique.jpg.asset.json"
+  },
+  {
+    "name": "chapeau-brode-losanges.webp",
+    "url": "/images/catalogue/chapeau-brode-losanges.webp",
+    "size": 291356,
+    "sha256": "d1d62857926acb19e851512b36058327e8e46b27b4d0f23afd9e1b4afc1c4f11",
+    "kind": "image",
+    "pointer": "chapeau-brode-losanges.webp.asset.json"
+  },
+  {
+    "name": "chapeau-brode-rayures.jpg",
+    "url": "/images/catalogue/chapeau-brode-rayures.jpg",
+    "size": 107208,
+    "sha256": "7f218d0394eae6b057860a53b5ec1caf0f84c6910db452a86e7aa3f6108f697c",
+    "kind": "image",
+    "pointer": "chapeau-brode-rayures.jpg.asset.json"
+  },
+  {
+    "name": "chapeaux-hommes.jpg",
+    "url": "/images/catalogue/chapeaux-hommes.jpg",
+    "size": 77834,
+    "sha256": "06f913376bdc48179e84a01c5c5d562599cb086f36324b35f26c89591fc20fbf",
+    "kind": "image",
+    "pointer": "chapeaux-hommes.jpg.asset.json"
+  },
+  {
+    "name": "chaussure-marche-bleue.jpg",
+    "url": "/images/catalogue/chaussure-marche-bleue.jpg",
+    "size": 27713,
+    "sha256": "62b8da3b0875117f4b7adb8b5e96ed5c7e19330aec08d4c32d48b313b6cc96a8",
+    "kind": "image",
+    "pointer": "chaussure-marche-bleue.jpg.asset.json"
+  },
+  {
+    "name": "chaussure-marche-grise.webp",
+    "url": "/images/catalogue/chaussure-marche-grise.webp",
+    "size": 44596,
+    "sha256": "030166041c33b1a6fcd4b10c3be66a336fa3dfc49f92930dda495bd92b7584f5",
+    "kind": "image",
+    "pointer": "chaussure-marche-grise.webp.asset.json"
+  },
+  {
+    "name": "chaussure-marche-marron.jpg",
+    "url": "/images/catalogue/chaussure-marche-marron.jpg",
+    "size": 10959,
+    "sha256": "02b50fc4d23cdd5a7588bff4912413763df1740e375d564632c2cf034c1914e1",
+    "kind": "image",
+    "pointer": "chaussure-marche-marron.jpg.asset.json"
+  },
+  {
+    "name": "chaussure-marche-noire.webp",
+    "url": "/images/catalogue/chaussure-marche-noire.webp",
+    "size": 232022,
+    "sha256": "f687d9a66e12c5259e7dfdd719481007b953a1af3e5e804f78d40fbdecde5605",
+    "kind": "image",
+    "pointer": "chaussure-marche-noire.webp.asset.json"
+  },
+  {
+    "name": "chaussures-femmes.jpg",
+    "url": "/images/catalogue/chaussures-femmes.jpg",
+    "size": 104764,
+    "sha256": "7c7536d0dee0fed02ee2aa7f667621f0cc77e8a3566b740988893dbd2b1ee7eb",
+    "kind": "image",
+    "pointer": "chaussures-femmes.jpg.asset.json"
+  },
+  {
+    "name": "chaussures-hommes.jpg",
+    "url": "/images/catalogue/chaussures-hommes.jpg",
+    "size": 270088,
+    "sha256": "05aed29b968de0c1e556edfe9802285a4435ea7e9d43eda7bc36ce6b151af4c1",
+    "kind": "image",
+    "pointer": "chaussures-hommes.jpg.asset.json"
+  },
+  {
+    "name": "hero-toure-kawoura.jpg",
+    "url": "/images/accueil/hero-toure-kawoura.jpg",
+    "size": 127818,
+    "sha256": "7e5ec27f53cda9f21011de2e9bcb680b8736bec326ab6737ee287364a52d3a99",
+    "kind": "image",
+    "pointer": "hero-toure-kawoura.jpg.asset.json"
+  },
+  {
+    "name": "hero-toure-kawoura.mp4",
+    "url": "/videos/hero-toure-kawoura.mp4",
+    "size": 215752,
+    "sha256": "a5783f18e045ef856dc8f80b47dd52caaf9429cea96706b1a756da6ac1544ae5",
+    "kind": "video",
+    "pointer": "hero-toure-kawoura.mp4.asset.json"
+  },
+  {
+    "name": "hijab.jpg",
+    "url": "/images/catalogue/hijab.jpg",
+    "size": 82987,
+    "sha256": "e3dc02ed51d72629d29ed229aa3923d296b0f3b524bc3bb87bb0196fea65f0c1",
+    "kind": "image",
+    "pointer": "hijab.jpg.asset.json"
+  },
+  {
+    "name": "jilbab-homme-beige.jpg",
+    "url": "/images/catalogue/jilbab-homme-beige.jpg",
+    "size": 27490,
+    "sha256": "3a0117cc388cfc2a38262fca7e82a564309ad424bb0fe2697f4709babf193eed",
+    "kind": "image",
+    "pointer": "jilbab-homme-beige.jpg.asset.json"
+  },
+  {
+    "name": "jilbab-homme-bleu.jpg",
+    "url": "/images/catalogue/jilbab-homme-bleu.jpg",
+    "size": 27414,
+    "sha256": "b8eb74e0dc2e14033d1f45d851cd0d65bf9cd7e8901986606c5f52c62018c8dc",
+    "kind": "image",
+    "pointer": "jilbab-homme-bleu.jpg.asset.json"
+  },
+  {
+    "name": "jilbab-homme-noir.jpg",
+    "url": "/images/catalogue/jilbab-homme-noir.jpg",
+    "size": 13328,
+    "sha256": "c0a5036973d7f62ad67402723f44182a95426039ff55e0800e6b109f688bdde7",
+    "kind": "image",
+    "pointer": "jilbab-homme-noir.jpg.asset.json"
+  },
+  {
+    "name": "kawoura-wordmark-sdf.png",
+    "url": "/images/textures/kawoura-wordmark-sdf.png",
+    "size": 36189,
+    "sha256": "44f6a8d3ec9edfdaf6f01b2cd66a5cb03690fa4f6afe7c2d2af1011f767049fc",
+    "kind": "image",
+    "pointer": "kawoura-wordmark-sdf.png.asset.json"
+  },
+  {
+    "name": "montres.jpg",
+    "url": "/images/catalogue/montres.jpg",
+    "size": 150827,
+    "sha256": "c44f1a0beb71bde11e7fbf7626c077555a8eac0fcaf2471a98e0d1c973e4a8c6",
+    "kind": "image",
+    "pointer": "montres.jpg.asset.json"
+  },
+  {
+    "name": "pressing.jpg",
+    "url": "/images/pressing/pressing.jpg",
+    "size": 128191,
+    "sha256": "fe3be201b807d7fcf907889152159bf171bfaac5648c0a65b007ec578f540f47",
+    "kind": "image",
+    "pointer": "pressing.jpg.asset.json"
+  },
+  {
+    "name": "skechers-detouree-bleue.png",
+    "url": "/images/catalogue/skechers-detouree-bleue.png",
+    "size": 288324,
+    "sha256": "f32714a31f7da9b39141f3f5b2c0dc4f3305860e34144839572d8849050fbf49",
+    "kind": "image",
+    "pointer": "skechers-detouree-bleue.png.asset.json"
+  },
+  {
+    "name": "skechers-detouree-grise.png",
+    "url": "/images/catalogue/skechers-detouree-grise.png",
+    "size": 486243,
+    "sha256": "ae7e726e5c680fcddce89fe0230dc9ce2ab06cb9c569e61b1ebae98897907e34",
+    "kind": "image",
+    "pointer": "skechers-detouree-grise.png.asset.json"
+  },
+  {
+    "name": "skechers-detouree-marron.png",
+    "url": "/images/catalogue/skechers-detouree-marron.png",
+    "size": 103824,
+    "sha256": "0fb19b87fe3b3378f88ae878cfcb0f73d7ffd2c318b4579394fa666028c60e96",
+    "kind": "image",
+    "pointer": "skechers-detouree-marron.png.asset.json"
+  },
+  {
+    "name": "skechers-detouree-noire.png",
+    "url": "/images/catalogue/skechers-detouree-noire.png",
+    "size": 830094,
+    "sha256": "118fca4540615ebc8fe5518dd3decf64ead021e6272532809f70121a0b3ba14b",
+    "kind": "image",
+    "pointer": "skechers-detouree-noire.png.asset.json"
+  },
+  {
+    "name": "tapis.jpg",
+    "url": "/images/catalogue/tapis.jpg",
+    "size": 486412,
+    "sha256": "16f8361d9cd47f973f9c5656f6f3d4ee413770d2d941ce481106b9582a6e0525",
+    "kind": "image",
+    "pointer": "tapis.jpg.asset.json"
+  },
+  {
+    "name": "toure-kawoura-logo-transparent.png",
+    "url": "/images/identite/toure-kawoura-logo-transparent.png",
+    "size": 178083,
+    "sha256": "70fdbf9a2d1269ee8b4a7890ee83919f2bf1f9b4f4648c76e4bb2f1a0a68de81",
+    "kind": "image",
+    "pointer": "toure-kawoura-logo-transparent.png.asset.json"
+  },
+  {
+    "name": "toure-kawoura-logo.png",
+    "url": "/images/identite/toure-kawoura-logo.png",
+    "size": 149231,
+    "sha256": "173e489b269c146154187f55c21472ea23d50f0e8b2b641cab550c8a1883d4b8",
+    "kind": "image",
+    "pointer": "toure-kawoura-logo.png.asset.json"
+  },
+  {
+    "name": "video-abaya.mp4",
+    "url": "/videos/video-abaya.mp4",
+    "size": 82337,
+    "sha256": "8ae08cb8a1527d49d5d761786ffa395621e599fea709bc07b36b722e366fc460",
+    "kind": "video",
+    "pointer": "video-abaya.mp4.asset.json"
+  },
+  {
+    "name": "video-essential.mp4",
+    "url": "/videos/video-essential.mp4",
+    "size": 68786,
+    "sha256": "22b08bd44c582db6f90f5618b344e571f27774e9612b0584e213340c6e08587b",
+    "kind": "video",
+    "pointer": "video-essential.mp4.asset.json"
+  },
+  {
+    "name": "video-flora.mp4",
+    "url": "/videos/video-flora.mp4",
+    "size": 138659,
+    "sha256": "c5c725b435421c939d3638a17c41ba666815afde4176247d461191be6e9bc36a",
+    "kind": "video",
+    "pointer": "video-flora.mp4.asset.json"
+  },
+  {
+    "name": "video-heritage.mp4",
+    "url": "/videos/video-heritage.mp4",
+    "size": 124700,
+    "sha256": "672bf9c5387c6dd6bbed5616b391c94d661be9a8b914e84e95156c1cb414a2ba",
+    "kind": "video",
+    "pointer": "video-heritage.mp4.asset.json"
+  },
+  {
+    "name": "video-hijab.mp4",
+    "url": "/videos/video-hijab.mp4",
+    "size": 77216,
+    "sha256": "9d7ebe12a82db3608c377478f765bd21fc1f8d2b757af91e3017f5ecc5c2ce89",
+    "kind": "video",
+    "pointer": "video-hijab.mp4.asset.json"
+  },
+  {
+    "name": "video-onyx.mp4",
+    "url": "/videos/video-onyx.mp4",
+    "size": 63870,
+    "sha256": "8883b72ef399265eec7683e0103edc957f3feab9aa35c39ed2f03814354dd39f",
+    "kind": "video",
+    "pointer": "video-onyx.mp4.asset.json"
+  },
+  {
+    "name": "video-ottoman.mp4",
+    "url": "/videos/video-ottoman.mp4",
+    "size": 236094,
+    "sha256": "c3453f02ca75f1d9d15305e42b1b3031421b414859e371422835651e74b12920",
+    "kind": "video",
+    "pointer": "video-ottoman.mp4.asset.json"
+  },
+  {
+    "name": "video-sahara.mp4",
+    "url": "/videos/video-sahara.mp4",
+    "size": 140754,
+    "sha256": "29e0ae1127a900bb29d9c5ad1444baf6fa21f36c3f210d7e14926851491d66c8",
+    "kind": "video",
+    "pointer": "video-sahara.mp4.asset.json"
+  },
+  {
+    "name": "video-sapphire-detail.mp4",
+    "url": "/videos/video-sapphire-detail.mp4",
+    "size": 89709,
+    "sha256": "b3d11751b8f5233a27433a5d3d624da6ad60a3ca6d110f2721ffc31ab9b59f98",
+    "kind": "video",
+    "pointer": "video-sapphire-detail.mp4.asset.json"
+  },
+  {
+    "name": "video-sapphire.mp4",
+    "url": "/videos/video-sapphire.mp4",
+    "size": 62129,
+    "sha256": "069d856e3c034f0f158e14145154ee1d6809868916e7d1c41fcdc9a3765de0a8",
+    "kind": "video",
+    "pointer": "video-sapphire.mp4.asset.json"
+  },
+  {
+    "name": "video-soin.mp4",
+    "url": "/videos/video-soin.mp4",
+    "size": 116524,
+    "sha256": "4147209f18703c39ccc3d9fb5ec86833974222f76c07aab2237fd7302a93f546",
+    "kind": "video",
+    "pointer": "video-soin.mp4.asset.json"
+  },
+  {
+    "name": "video-terra.mp4",
+    "url": "/videos/video-terra.mp4",
+    "size": 234880,
+    "sha256": "6d93cf05a895629f53e5d5719dcef529563222a19721f35e5b1a0016bfaf1a34",
+    "kind": "video",
+    "pointer": "video-terra.mp4.asset.json"
+  },
+  {
+    "name": "whatsapp-logo.png",
+    "url": "/images/identite/whatsapp-logo.png",
+    "size": 99221,
+    "sha256": "2debd2690c3d9e829df13dd15f3cc2d13b63f53558e609bf98172aecbc1c70e5",
+    "kind": "image",
+    "pointer": "whatsapp-logo.png.asset.json"
+  },
+  {
+    "name": "cormorant-garamond-italic-400.ttf",
+    "url": "/fonts/cormorant-garamond-italic-400.ttf",
+    "size": 293036,
+    "sha256": "0b9a8a33cfaa624d30f70f9b6686da769b319b8c37a55af16e29fef690108bbf",
+    "kind": "font"
+  },
+  {
+    "name": "cormorant-garamond-italic-500.ttf",
+    "url": "/fonts/cormorant-garamond-italic-500.ttf",
+    "size": 293244,
+    "sha256": "14efb9443652199ade5bc6ba8637b4084acce40a58368a3808f84f55667e3e90",
+    "kind": "font"
+  },
+  {
+    "name": "cormorant-garamond-normal-400.ttf",
+    "url": "/fonts/cormorant-garamond-normal-400.ttf",
+    "size": 290236,
+    "sha256": "6d37a86241a25d63f8fe6018b4c083449886b7165c1acb15edd0f574f690ecf7",
+    "kind": "font"
+  },
+  {
+    "name": "cormorant-garamond-normal-500.ttf",
+    "url": "/fonts/cormorant-garamond-normal-500.ttf",
+    "size": 290496,
+    "sha256": "1724047c8988ca5155bff667bc48fa52e97d57aabc6b42eebbf986f21a4be20b",
+    "kind": "font"
+  },
+  {
+    "name": "cormorant-garamond-normal-600.ttf",
+    "url": "/fonts/cormorant-garamond-normal-600.ttf",
+    "size": 290392,
+    "sha256": "69e7ae35cba23d962227b86f99217c250e642e4c6f6104b4f3ec465039e4e2d8",
+    "kind": "font"
+  },
+  {
+    "name": "cormorant-garamond-normal-700.ttf",
+    "url": "/fonts/cormorant-garamond-normal-700.ttf",
+    "size": 289992,
+    "sha256": "440daf036a35abd6d2bdfa92b14ab0f150cce690fe6d767ee5cab15a1a10a87f",
+    "kind": "font"
+  },
+  {
+    "name": "manrope-normal-400.ttf",
+    "url": "/fonts/manrope-normal-400.ttf",
+    "size": 96200,
+    "sha256": "ed335894f8d954263675f7e457bf657374d8b7be629be4dc43aef97c309ad3ae",
+    "kind": "font"
+  },
+  {
+    "name": "manrope-normal-500.ttf",
+    "url": "/fonts/manrope-normal-500.ttf",
+    "size": 96300,
+    "sha256": "437dc9f921739a6893128fa4dfc299424951148475815a9a213a46457878c42b",
+    "kind": "font"
+  },
+  {
+    "name": "manrope-normal-600.ttf",
+    "url": "/fonts/manrope-normal-600.ttf",
+    "size": 96348,
+    "sha256": "68ed4be49ec7d32f07b42f9232dc01ca1df7a77be1d9b0731aac74db58235f34",
+    "kind": "font"
+  },
+  {
+    "name": "manrope-normal-700.ttf",
+    "url": "/fonts/manrope-normal-700.ttf",
+    "size": 96188,
+    "sha256": "ea1f264039fed13fd36e6d6f49fcae4fe7007def02cf2972b5c7f6d6f1349d06",
+    "kind": "font"
+  },
+  {
+    "name": "manrope-normal-800.ttf",
+    "url": "/fonts/manrope-normal-800.ttf",
+    "size": 96816,
+    "sha256": "a8291b05b2732801abdbbb6d06866c57431c3b990638462423e692151b5e0895",
+    "kind": "font"
+  },
+  {
+    "name": "favicon.png",
+    "url": "/favicon.png",
+    "size": 3213,
+    "sha256": "230f4f5223fc8b78b67449dab5d8b19e4602df9a6147c2a3905ca0e555d73277",
+    "kind": "image"
+  }
+]

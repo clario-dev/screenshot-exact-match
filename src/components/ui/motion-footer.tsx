@@ -1,13 +1,16 @@
+import { staticAssets } from "@/data/static-assets";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { useEffect, useRef } from "react";
 
-import logoAsset from "@/assets/toure-kawoura-logo.png.asset.json";
 import { BOUTIQUE_ADDRESS, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { Wordmark } from "./wordmark";
 import "./motion-footer.css";
+
+const logoAsset = staticAssets["toure-kawoura-logo.png"];
+
 
 const HEIGHT_VARIABLE = "--cinematic-footer-height";
 

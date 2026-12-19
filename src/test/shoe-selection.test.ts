@@ -1,7 +1,10 @@
+import { staticAssets } from "@/data/static-assets";
 import { describe, expect, it } from "vitest";
 import { getCollection, getCollectionProducts } from "@/data/catalog";
-import stripedHat from "@/assets/chapeau-brode-rayures.jpg.asset.json";
 import { createShoeWhatsAppUrl } from "@/lib/whatsapp";
+
+const stripedHat = staticAssets["chapeau-brode-rayures.jpg"];
+
 
 describe("sélection fournie par la boutique", () => {
   it("présente les quatre chaussures et les trois chapeaux conservés", () => {

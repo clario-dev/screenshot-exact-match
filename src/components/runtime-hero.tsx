@@ -1,12 +1,15 @@
+import { staticAssets } from "@/data/static-assets";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { useEffect, useRef } from "react";
 
-import heroPoster from "@/assets/hero-toure-kawoura.jpg.asset.json";
-import heroVideo from "@/assets/hero-toure-kawoura.mp4.asset.json";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import "./runtime-hero.css";
+
+const heroPoster = staticAssets["hero-toure-kawoura.jpg"];
+const heroVideo = staticAssets["hero-toure-kawoura.mp4"];
+
 
 type Particle = {
   x: number;

@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
+    "build": "bun run check:assets && vite build",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
+    "check:assets": "vitest run src/test/git-images.test.ts --maxWorkers=2",
     "test:watch": "vitest"
   },
   "overrides": {

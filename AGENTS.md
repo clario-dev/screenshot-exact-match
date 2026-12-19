@@ -30,5 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Catalog content and business contact details live in `src/data/catalog.ts`; WhatsApp message builders live in `src/lib/whatsapp.ts` so every order uses the same destination and format.
-- Keep every current and future CDN image as a real Git-viewable copy in `docs/images`, separate from app delivery; run the image-copy test after adding assets so new images cannot be omitted.
+- Serve all static media from local `public/images`, `public/videos`, and `public/fonts`, preserving original bytes; register files and SHA-256 checksums in `public/static-resources.json` and media paths in `src/data/static-assets.ts`. Do not import CDN pointers into runtime code or duplicate images in docs: local resources support independent hosting. Run `bun run check:assets` after adding or changing resources; production builds run this check.
 - Reuse the shoe showcase in the homepage and men's shoe collection, deriving models from the catalog and asking WhatsApp to confirm price, size and availability rather than inventing stock.

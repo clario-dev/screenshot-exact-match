@@ -1,6 +1,9 @@
+import { staticAssets } from "@/data/static-assets";
 import { useEffect, useRef } from "react";
 
-import wordmarkTexture from "@/assets/kawoura-wordmark-sdf.png.asset.json";
+const wordmarkTexture = staticAssets["kawoura-wordmark-sdf.png"];
+
+
 
 const vertex = `#version 300 es
 in vec2 position;

@@ -1,19 +1,22 @@
-import abayaImage from "@/assets/abaya-kuwait-noire.webp.asset.json";
-import hatsImage from "@/assets/chapeau-brode-losanges.webp.asset.json";
-import starHat from "@/assets/chapeau-brode-etoiles.webp.asset.json";
-import stripedHat from "@/assets/chapeau-brode-rayures.jpg.asset.json";
-import womenShoesImage from "@/assets/chaussures-femmes.jpg.asset.json";
-import menShoesImage from "@/assets/chaussure-marche-noire.webp.asset.json";
-import greyShoe from "@/assets/chaussure-marche-grise.webp.asset.json";
-import brownShoe from "@/assets/chaussure-marche-marron.jpg.asset.json";
-import blueShoe from "@/assets/chaussure-marche-bleue.jpg.asset.json";
-import hijabImage from "@/assets/hijab.jpg.asset.json";
-import beigeJilbabImage from "@/assets/jilbab-homme-beige.jpg.asset.json";
-import blueJilbabImage from "@/assets/jilbab-homme-bleu.jpg.asset.json";
-import blackJilbabImage from "@/assets/jilbab-homme-noir.jpg.asset.json";
-import watchesImage from "@/assets/montres.jpg.asset.json";
-import pressingImage from "@/assets/pressing.jpg.asset.json";
-import rugsImage from "@/assets/tapis.jpg.asset.json";
+import { staticAssets } from "@/data/static-assets";
+
+const abayaImage = staticAssets["abaya-kuwait-noire.webp"];
+const hatsImage = staticAssets["chapeau-brode-losanges.webp"];
+const starHat = staticAssets["chapeau-brode-etoiles.webp"];
+const stripedHat = staticAssets["chapeau-brode-rayures.jpg"];
+const womenShoesImage = staticAssets["chaussures-femmes.jpg"];
+const menShoesImage = staticAssets["chaussure-marche-noire.webp"];
+const greyShoe = staticAssets["chaussure-marche-grise.webp"];
+const brownShoe = staticAssets["chaussure-marche-marron.jpg"];
+const blueShoe = staticAssets["chaussure-marche-bleue.jpg"];
+const hijabImage = staticAssets["hijab.jpg"];
+const beigeJilbabImage = staticAssets["jilbab-homme-beige.jpg"];
+const blueJilbabImage = staticAssets["jilbab-homme-bleu.jpg"];
+const blackJilbabImage = staticAssets["jilbab-homme-noir.jpg"];
+const watchesImage = staticAssets["montres.jpg"];
+const pressingImage = staticAssets["pressing.jpg"];
+const rugsImage = staticAssets["tapis.jpg"];
+
 
 export const WHATSAPP_NUMBER = "22995553763";
 export const WHATSAPP_DISPLAY = "+229 95 55 37 63";

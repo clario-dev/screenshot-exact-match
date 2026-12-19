@@ -9,8 +9,8 @@ describe("galerie vidéo Touré Kawoura", () => {
     expect(new Set(videoGalleryCards.map((card) => card.src)).size).toBe(12);
     for (const card of videoGalleryCards) {
       if (card.staticImage) expect(card.src).toBe(card.poster);
-      else expect(card.src).toMatch(/^\/__l5e\/assets-v1\/.+\.mp4$/);
-      expect(card.poster).toMatch(/^\/__l5e\/assets-v1\//);
+      else expect(card.src).toMatch(/^\/videos\/.+\.mp4$/);
+      expect(card.poster).toMatch(/^\/images\//);
     }
   });
 

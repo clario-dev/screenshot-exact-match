@@ -1,3 +1,4 @@
+import { staticAssets } from "@/data/static-assets";
 import { Link } from "@tanstack/react-router";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowLeft, ArrowRight, Heart, Pause, Play, X } from "lucide-react";
@@ -5,11 +6,13 @@ import { useState, type CSSProperties, type PointerEvent } from "react";
 import { useHydrated } from "@tanstack/react-router";
 import { getCollectionProducts } from "@/data/catalog";
 import { createShoeWhatsAppUrl } from "@/lib/whatsapp";
-import black from "@/assets/skechers-detouree-noire.png.asset.json";
-import grey from "@/assets/skechers-detouree-grise.png.asset.json";
-import brown from "@/assets/skechers-detouree-marron.png.asset.json";
-import blue from "@/assets/skechers-detouree-bleue.png.asset.json";
 import "./sneaker-product-hero.css";
+
+const black = staticAssets["skechers-detouree-noire.png"];
+const grey = staticAssets["skechers-detouree-grise.png"];
+const brown = staticAssets["skechers-detouree-marron.png"];
+const blue = staticAssets["skechers-detouree-bleue.png"];
+
 
 const models = getCollectionProducts("hommes", "chaussures");
 const looks = [

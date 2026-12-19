@@ -1,12 +1,15 @@
+import { staticAssets } from "@/data/static-assets";
 import { Link, useLocation } from "@tanstack/react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logoAsset from "@/assets/toure-kawoura-logo-transparent.png.asset.json";
 import { abayaPhoto, blueJilbabPhoto, WHATSAPP_DISPLAY } from "@/data/catalog";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
+
+const logoAsset = staticAssets["toure-kawoura-logo-transparent.png"];
+
 
 const menuGroups = [
   {
